@@ -3,7 +3,7 @@
 Copy-pasteable starting points for running a Go adapter in *remote* (phone-home)
 mode, where the adapter dials out to a Criteria host's `remote` environment shim
 instead of being launched locally. See the
-["Running as a remote adapter"](../../README.md#running-as-a-remote-adapter)
+["Running as a remote adapter"](https://github.com/brokenbots/criteria-go-adapter-sdk#running-as-a-remote-adapter)
 section of the SDK README for the `adapterhost.ServeRemote` API.
 
 | File | Use |

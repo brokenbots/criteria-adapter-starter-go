@@ -6,8 +6,8 @@
 #   sudo systemctl enable --now criteria-adapter
 #
 # The adapter dials out to the Criteria host and reconnects automatically; the
-# SDK's serveRemote() backoff plus systemd's Restart=always give two layers of
-# resilience.
+# adapterhost.ServeRemote backoff plus systemd's Restart=always give two layers
+# of resilience.
 [Unit]
 Description=Criteria remote adapter (phone-home)
 After=network-online.target
@@ -15,7 +15,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-# A self-contained adapter binary built from this SDK (go build).
+# A self-contained adapter binary built from this repo (go build).
 ExecStart=/usr/local/bin/criteria-adapter-myadapter
 EnvironmentFile=/etc/criteria/adapter.env
 # /etc/criteria/adapter.env defines:
