@@ -6,8 +6,8 @@ package main
 import (
 	"context"
 
-	"github.com/brokenbots/criteria-go-adapter-sdk/adapterhost"
 	v2 "github.com/brokenbots/criteria-adapter-proto/criteria/v2"
+	"github.com/brokenbots/criteria-go-adapter-sdk/adapterhost"
 )
 
 type greeterAdapter struct {
