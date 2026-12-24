@@ -80,6 +80,6 @@ bug id and a review date.
 
 | Dependency | Held at | Reason (advisory / bug) | Review by |
 | --- | --- | --- | --- |
-| _none_ | | | |
+| [`criteria-go-adapter-sdk`](https://github.com/brokenbots/criteria-go-adapter-sdk) | v0.5.4 | sdk v0.6.0/v0.7.0 reference `v2.Example` / `InfoResponse.examples` (proto KB-288), which exists only on unreleased proto main (`v0.7.1-0.20261019…`), not in released proto v0.8.0 — the sdk+proto pins dependabot proposes (PR #14 pattern) fail `go build`. Held on the 0.5 line pending an sdk release that pairs with a released proto. Matching `ignore` in `.github/dependabot.yml`. | 2027-03-24 |
 
 On the review date the exception must be cleared or re-justified.
