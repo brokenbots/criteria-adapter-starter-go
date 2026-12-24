@@ -1,4 +1,4 @@
-# Kubernetes deployment for a remote (phone-home) TypeScript adapter.
+# Kubernetes deployment for a remote (phone-home) Go adapter.
 # Apply with: kubectl apply -f deployment.yaml
 #
 # The adapter dials out to CRITERIA_REMOTE_HOST; nothing needs to reach *into*
@@ -47,8 +47,9 @@ spec:
     spec:
       containers:
         - name: adapter
-          # Built from the adapter repo's published OCI image (D12). The
-          # container entrypoint calls serveRemote() (see Dockerfile).
+          # Built from the adapter repo's published OCI image. The container
+          # entrypoint calls the adapter with adapterhost.ServeRemote (see
+          # Dockerfile).
           image: ghcr.io/your-org/criteria-adapter-myadapter:v1.0.0
           resources:
             requests:

@@ -35,3 +35,13 @@ updates:
         update-types:
           - minor
           - patch
+    ignore:
+      # criteria-go-adapter-sdk v0.6.0/v0.7.0 build against UNRELEASED proto
+      # main (KB-288: v2.Example / InfoResponse.examples, proto pseudo
+      # v0.7.1-0.20261019) and fail to compile against the latest released
+      # proto (v0.8.0) — "undefined: v2.Example". Hold on the 0.5 line until a
+      # sdk release pairs with a released proto. Dated exception recorded in
+      # docs/dependency-policy.md ("Holding a dependency below latest").
+      - dependency-name: github.com/brokenbots/criteria-go-adapter-sdk
+        versions:
+          - ">= 0.6.0"
